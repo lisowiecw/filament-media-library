@@ -35,7 +35,7 @@ jobs:
       # to `HEAD`, and every Unreleased link in this file has pointed at `main`
       # since v0.1.0.
       - name: Update changelog
-        uses: stefanzweifel/changelog-updater-action@a938690fad7edf25368f37e43a1ed1b34303eb36 # v1
+        uses: stefanzweifel/changelog-updater-action@c3660f6019ba507bbd3328a01f623b2b3f7f46ba # v1
         with:
           latest-version: ${{ github.event.release.name }}
           compare-url-target-revision: main
@@ -46,7 +46,7 @@ jobs:
       # to create or approve pull requests", leaving the pull request to be
       # opened by hand from the branch that is already there.
       - name: Open a pull request with the updated changelog
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
         with:
           branch: changelog/${{ github.event.release.name }}
           delete-branch: true
