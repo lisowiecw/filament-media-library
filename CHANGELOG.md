@@ -1,6 +1,8 @@
 # Release Notes
 
-## [Unreleased](https://github.com/lisowiecw/filament-media-library/compare/v0.4.0...main)
+## [Unreleased](https://github.com/lisowiecw/filament-media-library/compare/v0.4.1...main)
+
+## [v0.4.1](https://github.com/lisowiecw/filament-media-library/compare/v0.4.0...v0.4.1) - 2027-01-02
 
 ## [v0.4.0](https://github.com/lisowiecw/filament-media-library/compare/v0.3.0...v0.4.0) - 2026-09-11
 
